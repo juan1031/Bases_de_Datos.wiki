@@ -1,3 +1,5 @@
+Se realizara un análisis de sentencias SQL por cada Ejercicio, realizando la explicación de cómo funciona el código y que resultados se generaron de las siguientes tablas:
+
 ESTRUCTURA DE LA BASE DE DATOS:
 
 -- Tabla de clientes
