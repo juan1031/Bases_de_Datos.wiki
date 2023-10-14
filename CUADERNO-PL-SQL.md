@@ -1,7 +1,8 @@
 Se realizara un análisis de sentencias SQL donde por cada ejercicio, se realizará la explicación de cómo funciona el código y que resultados se generaron de las siguientes tablas:
 
 ESTRUCTURA DE LA BASE DE DATOS:
-`-- Tabla de clientes
+```
+-- Tabla de clientes
 
 CREATE TABLE ClientePLSQL (
     id_cliente NUMBER PRIMARY KEY,
@@ -51,4 +52,5 @@ CREATE TABLE ReservaPLSQL (
     fecha_reserva DATE,
     FOREIGN KEY (id_cliente) REFERENCES Cliente(id_cliente),
     FOREIGN KEY (id_sucursal) REFERENCES Sucursal(id_sucursal)
-);`
+);
+```
