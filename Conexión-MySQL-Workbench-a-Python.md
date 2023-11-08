@@ -40,4 +40,4 @@ Ya en la salida se creo la base de datos **dbmysql**
 
 `print(conexion) # Observamos el objeto creado por la conexión`
 
-Debe aparecer como salida un obejto: `<mysql.connector.connection_cext.CMySQLConnection object at 0x7fa2e811c790>`
+Debe aparecer como salida un objeto: `<mysql.connector.connection_cext.CMySQLConnection object at 0x7fa2e811c790>`
