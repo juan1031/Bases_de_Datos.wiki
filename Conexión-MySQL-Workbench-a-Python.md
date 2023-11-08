@@ -32,3 +32,11 @@ Ya en la salida se creo la base de datos **dbmysql**
 
 ### Proceso de conexión
 
+`conexion = mysql.connector.connect(user='root', 
+                                   password='1234', 
+                                   host='localhost', 
+                                   database='bdmysql', 
+                                   port='3306')`
+`print(conexion) # Observamos el objeto creado por la conexión`
+
+Debe aparecer como salida un obejto: `<mysql.connector.connection_cext.CMySQLConnection object at 0x7fa2e811c790>`
